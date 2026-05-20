@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List for to do</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <main class="app-conteiner">
+        <header>
+            <h1>Mis tareas</h1>
+            <p class="subtitulo">Lista de tareas pendientes, proyecto de persistencia y DOM</p>
+        </header>
+
+        <section class="dashboard-section">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <p class="stat-label">Tareas totales</p>
+                    <p id="total-count" class="stat-value">0</p>
+                </div>
+                <div class="stat-card">
+                    <p class="stat-label">Completadas</p>
+                    <p id="completed-count" class="stat-value">0</p>
+                </div>
+                <div class="stat-card">
+                    <p class="stat-label">Pendientes</p>
+                    <p id="pending-count" class="stat-value">0</p>
+                </div>
+            </div>
+
+            <div class="filter-buttons">
+                <button type="button" id="filter-all" class="filter-btn active">Todas</button>
+                <button type="button" id="filter-pending" class="filter-btn">Pendientes</button>
+                <button type="button" id="filter-completed" class="filter-btn">Completadas</button>
+            </div>
+        </section>
+
+        <!--  Formulario para agregar tareas -->
+    
+        <section class="todo-form-section">
+            <form id="todo-form">
+                <div class="input-group">
+                    <input type="text"
+                    id="todo_input"
+                    placeholder="Agregar nueva tarea"
+                    required
+                    maxlength="100">
+                    <button type="submit" id="add-btn">Agregar</button>
+                </div>
+            </form>
+        </section>
+        <section class="todo-list-section">
+            <ul id="todo-list">
+
+            </ul>
+        </section>
+    </main>
+    <script src="script/app.js"></script>
+    
+</body>
+</html>
