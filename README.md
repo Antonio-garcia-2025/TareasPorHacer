@@ -19,8 +19,5 @@ Una aplicación web intuitiva y funcional para la gestión de tareas diarias, di
 
 ---
 
-## 📦 Instalación y Uso Local
-
-Sigue estos pasos para ejecutar el proyecto en tu entorno local:
 
 Éste repositorio fue creado solamente para el entrenamiento de las habilidades en Back End; por lo que te invito a que si revisas el código y encuentras alguna forma de mejorarlo con gusto puedes hacerlo. 
